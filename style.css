@@ -1,0 +1,137 @@
+body {
+    background: #e3c1e1;
+    font-family: "Poppins", sans-serif;
+    margin: 40px;
+    color: #333;
+}
+
+.container {
+    display: inline-block;
+    background: #99c1c9;
+    background: linear-gradient(90deg, rgb(153, 193, 201) 0%, #e8c5cf 50%, #ecd0f5 100%);
+    border-radius: 12px;
+    padding: 30px;
+    border: 2px solid #ccc;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    text-decoration: underline pink;
+}
+h1 {
+    color: #ff5733;
+    display: inline-block;
+    margin-right: 10px;
+    text-shadow: 10px 10px 10px #ae5454;
+}
+
+h2 {
+    color: #134e67;
+    display: inline-block;
+    margin-right: 10px;
+    text-shadow: 10px 8px 10px #444;
+}
+
+p {
+    display: inline-block;
+    background: #fdfdfd;
+    padding: 10px;
+    border-left: 5px solid #ff5733;
+    color: #444;
+    line-height: 1.6;
+}
+.para{
+    background-color: rgb(253, 213, 220);
+}
+strong {
+    color: #e74c3c;
+}
+
+em {
+    color: #16a085;
+    font-style: italic;
+}
+
+.highlight {
+    color: #9b59b6;
+    font-weight: bold;
+}
+
+a {
+    color: #2980b9;
+    text-decoration: none;
+    background: #eaf2f8;
+    padding: 2px 6px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #2980b9;
+    color: white;
+}
+
+mark {
+    background: #f9e79f;
+    color: #7d6608;
+}
+
+small {
+    color: #95a5a6;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    background: #e8f8f5;
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(46, 204, 113, 0.3);
+    max-width: 900px;
+    box-sizing: border-box;
+}
+
+.box-1 {
+    font-family: Ubunta;
+    flex: 0 0 250px;
+    width: 250px;
+    height: 200px;
+    background: #fef9e7;
+    border: 2px dashed #f1c40f;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 3px 10px rgba(241, 196, 15, 0.3);
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.box-2 {
+    font-family: Bitcount Grid Single;
+    font-size: 300;
+    flex: 0 0 250px;
+    width: 250px;
+    height: 200px;
+    background: #fef9e7;
+    border: 2px dashed #f1c40f;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 3px 10px rgba(241, 196, 15, 0.3);
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.box-3 {
+   font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+    flex: 0 0 250px;
+    width: 250px;
+    height: 200px;
+    background: #fef9e7;
+    border: 2px dashed #f1c40f;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 3px 10px rgba(241, 196, 15, 0.3);
+    overflow-y: auto;
+    box-sizing: border-box;
+}
